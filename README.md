@@ -70,19 +70,6 @@ vehicle-mlops/
 
 ---
 
-## Build status
-
-| Component | Status |
-|---|---|
-| `detect.py` / `ocr.py` split from notebook | ✅ Done |
-| `pipeline.py` (video loop, local CSV output) | ✅ Done |
-| `cars.xml` cascade committed to `models/` | ✅ Done |
-| Dockerfile | ⏳ Pending |
-| S3 output writer (CSV/Parquet to `detections/*`) | ⏳ Pending |
-| GitHub Actions build/push workflow | ⏳ Pending |
-| IAM task role policy | ⏳ Pending |
-| ECS Fargate task def + EventBridge schedule | ⏳ Pending |
-
 ---
 
 ## Local setup
